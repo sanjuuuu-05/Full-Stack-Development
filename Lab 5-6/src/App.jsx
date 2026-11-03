@@ -5,8 +5,7 @@ import DefectForm from './components/DefectForm.jsx'
 import SearchBar from './components/SearchBar.jsx'
 import DefectCard from './components/DefectCard.jsx'
 
-// JSON Server runs on port 3001 (npm run server) and serves /defects from db.json
-const API_URL = 'http://localhost:3001/defects'
+import { listDefects, createDefect, updateDefect, deleteDefect, getMode } from './api.js'
 
 const emptyForm = {
   inspector: '',
@@ -29,10 +28,10 @@ function App() {
 
   // READ: load every record once when the page opens
   useEffect(() => {
-    fetch(API_URL)
-      .then((res) => res.json())
-      .then((data) => setDefects(data))
-      .catch(() => setServerError(true))
+    listDefects().then((data) => {
+      setDefects(data)
+      setServerError(getMode() === 'local')
+    })
   }, [])
 
   // One handler for every input, select, radio and textarea (matched by its name)
@@ -51,22 +50,12 @@ function App() {
 
     if (editingId === null) {
       // CREATE -> POST
-      const res = await fetch(API_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
-      })
-      const created = await res.json()
+      const created = await createDefect(form)
       setDefects([...defects, created])
       setMessage('Report filed.')
     } else {
       // UPDATE -> PUT
-      const res = await fetch(API_URL + '/' + editingId, {
-        method: 'PUT',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
-      })
-      const updated = await res.json()
+      const updated = await updateDefect(editingId, form)
       setDefects(defects.map((d) => (d.id === editingId ? updated : d)))
       setMessage('Report updated.')
     }
@@ -101,7 +90,7 @@ function App() {
   // DELETE -> DELETE
   async function handleDelete(id) {
     if (!window.confirm('Delete this defect report?')) return
-    await fetch(API_URL + '/' + id, { method: 'DELETE' })
+    await deleteDefect(id)
     setDefects(defects.filter((d) => d.id !== id))
     if (editingId === id) handleCancel()
     setMessage('Report deleted.')
@@ -126,7 +115,7 @@ function App() {
 
       {serverError && (
         <div className="banner">
-          Cannot reach JSON Server on port 3001. Start it with <code>npm run server</code> and refresh.
+          JSON Server not reachable, so data is saved in this browser (Local Storage). Run <code>npm run server</code> and refresh to use db.json.
         </div>
       )}
 
