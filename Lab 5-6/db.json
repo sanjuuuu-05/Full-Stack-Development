@@ -1,0 +1,48 @@
+{
+  "defects": [
+    {
+      "id": 1,
+      "inspector": "R. Adebayo",
+      "section": "Section 14B",
+      "km": "42.3",
+      "defectType": "Crack",
+      "severity": "High",
+      "status": "Open",
+      "reportedOn": "2026-10-20",
+      "note": "Hairline crack on the outer rail near the joint."
+    },
+    {
+      "id": 2,
+      "inspector": "L. Fernandes",
+      "section": "Section 09A",
+      "km": "18.7",
+      "defectType": "Misalignment",
+      "severity": "Medium",
+      "status": "In Progress",
+      "reportedOn": "2026-10-22",
+      "note": "Minor lateral misalignment after monsoon washout."
+    },
+    {
+      "id": 3,
+      "inspector": "S. Kulkarni",
+      "section": "Section 22C",
+      "km": "61.0",
+      "defectType": "Surface Wear",
+      "severity": "Low",
+      "status": "Resolved",
+      "reportedOn": "2026-10-24",
+      "note": "Rail head wear within tolerance, re-checked and cleared."
+    },
+    {
+      "id": 4,
+      "inspector": "M. Iyer",
+      "section": "Section 31D",
+      "km": "77.5",
+      "defectType": "Loose Fastener",
+      "severity": "Medium",
+      "status": "Open",
+      "reportedOn": "2026-10-27",
+      "note": "Three clips missing on consecutive sleepers."
+    }
+  ]
+}
