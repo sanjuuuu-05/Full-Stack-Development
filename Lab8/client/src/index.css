@@ -1,0 +1,106 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Barlow', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Barlow Condensed', 'Barlow', ui-sans-serif, sans-serif;
+
+  --color-rail: #0b2545;      /* enamel blue of station furniture */
+  --color-night: #061426;     /* signal cabin at night */
+  --color-board: #ffc620;     /* station name board yellow */
+  --color-stop: #d92d35;
+  --color-caution: #f08c00;
+  --color-clear: #12935a;
+
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-edge: var(--edge);
+}
+
+:root {
+  --page: #edf1f6;
+  --panel: #ffffff;
+  --ink: #10213a;
+  --soft: #56677f;
+  --edge: #d5dde9;
+  color-scheme: light;
+}
+
+:root.dark {
+  --page: #081729;
+  --panel: #0f2440;
+  --ink: #e8eef8;
+  --soft: #9db0cb;
+  --edge: #213c61;
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-page text-ink font-sans antialiased;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+h1, h2, h3 { @apply font-display font-bold; text-wrap: balance; }
+
+:focus-visible { outline: 3px solid var(--color-board); outline-offset: 2px; }
+
+@layer components {
+  .panel { @apply rounded-2xl border border-edge bg-panel; }
+
+  .btn {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold
+      transition duration-200 active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50;
+  }
+  .btn-primary { @apply bg-board text-night hover:brightness-105 hover:shadow-lg hover:shadow-board/30; }
+  .btn-dark { @apply bg-rail text-white hover:bg-night dark:bg-white dark:text-night dark:hover:bg-slate-200; }
+  .btn-ghost { @apply border border-edge bg-panel text-ink hover:border-soft; }
+  .btn-danger { @apply bg-stop text-white hover:brightness-110; }
+  .icon-btn {
+    @apply inline-grid size-9 cursor-pointer place-items-center rounded-lg text-soft transition hover:bg-page hover:text-ink;
+  }
+
+  .field {
+    @apply w-full rounded-lg border border-edge bg-panel px-3.5 py-2.5 text-[15px] text-ink transition
+      placeholder:text-soft/70 hover:border-soft focus:border-rail focus:ring-4 focus:ring-board/30 focus:outline-none
+      dark:focus:border-board;
+  }
+  .field-error { @apply border-stop hover:border-stop; }
+}
+
+/* ---------- motion ---------- */
+@keyframes page-in { from { opacity: 0; transform: translateY(8px); } }
+@keyframes pop-in { from { opacity: 0; transform: translateY(12px) scale(0.97); } }
+@keyframes fade-in { from { opacity: 0; } }
+@keyframes shake { 20%, 60% { transform: translateX(-5px); } 40%, 80% { transform: translateX(5px); } }
+@keyframes shimmer { to { background-position: -200% 0; } }
+@keyframes pulse-ring { from { r: 7; opacity: 0.8; } to { r: 19; opacity: 0; } }
+@keyframes shrink { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+
+.page-in { animation: page-in 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+.pop-in { animation: pop-in 0.28s cubic-bezier(0.2, 0.9, 0.3, 1.2) backwards; }
+.fade-in { animation: fade-in 0.2s ease-out; }
+.shake { animation: shake 0.4s; }
+.pulse-ring { animation: pulse-ring 1.6s ease-out infinite; }
+.skeleton {
+  border-radius: 0.6rem;
+  background: linear-gradient(100deg, var(--edge) 30%, var(--panel) 50%, var(--edge) 70%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .train { display: none; }
+}
+
+@media print {
+  header, footer, .no-print { display: none !important; }
+}

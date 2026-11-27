@@ -1,0 +1,184 @@
+{
+  "info": {
+    "name": "TrackGuard API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://localhost:5000/api"
+    },
+    {
+      "key": "code",
+      "value": "TG-0017"
+    }
+  ],
+  "item": [
+    {
+      "name": "1 GET all",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/items",
+        "header": []
+      }
+    },
+    {
+      "name": "2 GET one",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/items/TG-0001",
+        "header": []
+      }
+    },
+    {
+      "name": "3 Filter by query",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/items?category=Rail%20Fracture",
+        "header": []
+      }
+    },
+    {
+      "name": "4 Filter by path",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/items/category/Drainage",
+        "header": []
+      }
+    },
+    {
+      "name": "5 Section and status",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/items/section/LHV?status=Open",
+        "header": []
+      }
+    },
+    {
+      "name": "6 POST add record",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/items",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Broken fish plate at joint\",\n  \"category\": \"Loose Fastening\",\n  \"severity\": \"Medium\",\n  \"section\": \"HAR\",\n  \"line\": \"Up\",\n  \"km\": 46.8,\n  \"inspector\": \"Asha Menon\",\n  \"inspectorEmail\": \"asha.menon@trackguard.example\",\n  \"reportedOn\": \"2026-11-27\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "7 POST duplicate (409)",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/items",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Broken fish plate at joint\",\n  \"category\": \"Loose Fastening\",\n  \"severity\": \"Medium\",\n  \"section\": \"HAR\",\n  \"line\": \"Up\",\n  \"km\": 46.8,\n  \"inspector\": \"Asha Menon\",\n  \"inspectorEmail\": \"asha.menon@trackguard.example\",\n  \"reportedOn\": \"2026-11-27\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "8 POST empty (400)",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/items",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "9 PUT update",
+      "request": {
+        "method": "PUT",
+        "url": "{{base}}/items/{{code}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Fish plate replaced\",\n  \"category\": \"Loose Fastening\",\n  \"severity\": \"Medium\",\n  \"section\": \"HAR\",\n  \"line\": \"Up\",\n  \"km\": 46.8,\n  \"inspector\": \"Asha Menon\",\n  \"inspectorEmail\": \"asha.menon@trackguard.example\",\n  \"reportedOn\": \"2026-11-27\",\n  \"status\": \"In Progress\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "10 PATCH status",
+      "request": {
+        "method": "PATCH",
+        "url": "{{base}}/items/{{code}}/status",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"Resolved\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "11 DELETE",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base}}/items/{{code}}",
+        "header": []
+      }
+    },
+    {
+      "name": "12 GET deleted (404)",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/items/{{code}}",
+        "header": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+[
+  {
+    "_id": "6b097d401f32afdc7dbf8bad",
+    "code": "TG-0001",
+    "title": "Loose rail anchors near bridge",
+    "category": "Loose Fastening",
+    "severity": "Low",
+    "status": "Open",
+    "section": "NLK",
+    "line": "Down",
+    "km": 2.8,
+    "inspector": "Farah Sheikh",
+    "inspectorEmail": "farah.sheikh@trackguard.example",
+    "reportedOn": "2026-11-11T06:00:00.000Z",
+    "speedLimit": null,
+    "notes": "Anchors have crept. Refit during the next maintenance block.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-11T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.423Z",
+    "updatedAt": "2026-11-27T12:53:20.423Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bae",
+    "code": "TG-0002",
+    "title": "Cross level dip on embankment",
+    "category": "Track Geometry",
+    "severity": "Medium",
+    "status": "In Progress",
+    "section": "ARS",
+    "line": "Up",
+    "km": 82.5,
+    "inspector": "Ravi Kumar",
+    "inspectorEmail": "ravi.kumar@trackguard.example",
+    "reportedOn": "2026-11-13T06:00:00.000Z",
+    "speedLimit": null,
+    "notes": "Packing started. Recheck levels after two days.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-13T06:00:00.000Z"
+      },
+      {
+        "status": "In Progress",
+        "at": "2026-11-14T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.430Z",
+    "updatedAt": "2026-11-27T12:53:20.430Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8baf",
+    "code": "TG-0003",
+    "title": "Track circuit showing occupied",
+    "category": "Signal Fault",
+    "severity": "High",
+    "status": "Resolved",
+    "section": "LHV",
+    "line": "Down",
+    "km": 30,
+    "inspector": "Asha Menon",
+    "inspectorEmail": "asha.menon@trackguard.example",
+    "reportedOn": "2026-11-14T06:00:00.000Z",
+    "speedLimit": null,
+    "notes": "Insulated joint replaced.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-14T06:00:00.000Z"
+      },
+      {
+        "status": "In Progress",
+        "at": "2026-11-15T06:00:00.000Z"
+      },
+      {
+        "status": "Resolved",
+        "at": "2026-11-16T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.435Z",
+    "updatedAt": "2026-11-27T12:53:20.435Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bb0",
+    "code": "TG-0004",
+    "title": "Ballast fouled with soil",
+    "category": "Ballast Deficiency",
+    "severity": "Low",
+    "status": "Resolved",
+    "section": "HAR",
+    "line": "Down",
+    "km": 53.4,
+    "inspector": "Joel Mathew",
+    "inspectorEmail": "joel.mathew@trackguard.example",
+    "reportedOn": "2026-11-16T06:00:00.000Z",
+    "speedLimit": null,
+    "notes": "Deep screening completed.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-16T06:00:00.000Z"
+      },
+      {
+        "status": "In Progress",
+        "at": "2026-11-17T06:00:00.000Z"
+      },
+      {
+        "status": "Resolved",
+        "at": "2026-11-18T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.439Z",
+    "updatedAt": "2026-11-27T12:53:20.439Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bb1",
+    "code": "TG-0005",
+    "title": "Pumping sleepers in wet patch",
+    "category": "Sleeper Damage",
+    "severity": "High",
+    "status": "Open",
+    "section": "NLK",
+    "line": "Up",
+    "km": 11.3,
+    "inspector": "Farah Sheikh",
+    "inspectorEmail": "farah.sheikh@trackguard.example",
+    "reportedOn": "2026-11-18T06:00:00.000Z",
+    "speedLimit": 60,
+    "notes": "Mud pumping seen under passing loads.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-18T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.443Z",
+    "updatedAt": "2026-11-27T12:53:20.443Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bb2",
+    "code": "TG-0006",
+    "title": "Weld failure at km post",
+    "category": "Rail Fracture",
+    "severity": "Critical",
+    "status": "Resolved",
+    "section": "ARS",
+    "line": "Down",
+    "km": 59.6,
+    "inspector": "Ravi Kumar",
+    "inspectorEmail": "ravi.kumar@trackguard.example",
+    "reportedOn": "2026-11-19T06:00:00.000Z",
+    "speedLimit": null,
+    "notes": "Rail cut and re-welded. Ultrasonic test passed.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-19T06:00:00.000Z"
+      },
+      {
+        "status": "In Progress",
+        "at": "2026-11-20T06:00:00.000Z"
+      },
+      {
+        "status": "Resolved",
+        "at": "2026-11-21T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.447Z",
+    "updatedAt": "2026-11-27T12:53:20.447Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bb3",
+    "code": "TG-0007",
+    "title": "Twist in track after tamping",
+    "category": "Track Geometry",
+    "severity": "Medium",
+    "status": "Open",
+    "section": "ARS",
+    "line": "Up",
+    "km": 71.2,
+    "inspector": "Asha Menon",
+    "inspectorEmail": "asha.menon@trackguard.example",
+    "reportedOn": "2026-11-21T06:00:00.000Z",
+    "speedLimit": 75,
+    "notes": "Recheck with the trolley after consolidation.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-21T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.450Z",
+    "updatedAt": "2026-11-27T12:53:20.450Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bb4",
+    "code": "TG-0008",
+    "title": "Loose fish plate bolts",
+    "category": "Loose Fastening",
+    "severity": "Medium",
+    "status": "Resolved",
+    "section": "LHV",
+    "line": "Up",
+    "km": 21.7,
+    "inspector": "Joel Mathew",
+    "inspectorEmail": "joel.mathew@trackguard.example",
+    "reportedOn": "2026-11-21T06:00:00.000Z",
+    "speedLimit": null,
+    "notes": "Bolts tightened and torque checked.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-21T06:00:00.000Z"
+      },
+      {
+        "status": "In Progress",
+        "at": "2026-11-22T06:00:00.000Z"
+      },
+      {
+        "status": "Resolved",
+        "at": "2026-11-23T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.454Z",
+    "updatedAt": "2026-11-27T12:53:20.454Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bb5",
+    "code": "TG-0009",
+    "title": "Fallen tree branch near track",
+    "category": "Obstruction",
+    "severity": "Medium",
+    "status": "Resolved",
+    "section": "ARS",
+    "line": "Down",
+    "km": 78,
+    "inspector": "Farah Sheikh",
+    "inspectorEmail": "farah.sheikh@trackguard.example",
+    "reportedOn": "2026-11-22T06:00:00.000Z",
+    "speedLimit": null,
+    "notes": "Removed by the section gang.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-22T06:00:00.000Z"
+      },
+      {
+        "status": "In Progress",
+        "at": "2026-11-23T06:00:00.000Z"
+      },
+      {
+        "status": "Resolved",
+        "at": "2026-11-24T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.457Z",
+    "updatedAt": "2026-11-27T12:53:20.457Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bb6",
+    "code": "TG-0010",
+    "title": "Blocked side drain",
+    "category": "Drainage",
+    "severity": "Low",
+    "status": "Open",
+    "section": "HAR",
+    "line": "Up",
+    "km": 44.3,
+    "inspector": "Asha Menon",
+    "inspectorEmail": "asha.menon@trackguard.example",
+    "reportedOn": "2026-11-23T06:00:00.000Z",
+    "speedLimit": null,
+    "notes": "Silt and vegetation. Clear before the next rain.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-23T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.461Z",
+    "updatedAt": "2026-11-27T12:53:20.461Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bb7",
+    "code": "TG-0011",
+    "title": "Home signal lamp intermittent",
+    "category": "Signal Fault",
+    "severity": "Medium",
+    "status": "In Progress",
+    "section": "NLK",
+    "line": "Up",
+    "km": 16.9,
+    "inspector": "Joel Mathew",
+    "inspectorEmail": "joel.mathew@trackguard.example",
+    "reportedOn": "2026-11-24T06:00:00.000Z",
+    "speedLimit": null,
+    "notes": "Technician suspects a loose cable gland.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-24T06:00:00.000Z"
+      },
+      {
+        "status": "In Progress",
+        "at": "2026-11-25T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.466Z",
+    "updatedAt": "2026-11-27T12:53:20.466Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bb8",
+    "code": "TG-0012",
+    "title": "Gauge widening on approach",
+    "category": "Track Geometry",
+    "severity": "High",
+    "status": "In Progress",
+    "section": "LHV",
+    "line": "Down",
+    "km": 36.5,
+    "inspector": "Ravi Kumar",
+    "inspectorEmail": "ravi.kumar@trackguard.example",
+    "reportedOn": "2026-11-24T06:00:00.000Z",
+    "speedLimit": 50,
+    "notes": "Gauge reading above tolerance over a 40 metre stretch.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-24T06:00:00.000Z"
+      },
+      {
+        "status": "In Progress",
+        "at": "2026-11-25T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.470Z",
+    "updatedAt": "2026-11-27T12:53:20.470Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bb9",
+    "code": "TG-0013",
+    "title": "Cracked concrete sleepers",
+    "category": "Sleeper Damage",
+    "severity": "Medium",
+    "status": "Open",
+    "section": "HAR",
+    "line": "Down",
+    "km": 49.1,
+    "inspector": "Farah Sheikh",
+    "inspectorEmail": "farah.sheikh@trackguard.example",
+    "reportedOn": "2026-11-25T06:00:00.000Z",
+    "speedLimit": null,
+    "notes": "Three consecutive sleepers show cracks at the rail seat.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-25T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.473Z",
+    "updatedAt": "2026-11-27T12:53:20.473Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bba",
+    "code": "TG-0014",
+    "title": "Ballast washed away near culvert",
+    "category": "Ballast Deficiency",
+    "severity": "High",
+    "status": "Open",
+    "section": "ARS",
+    "line": "Up",
+    "km": 63.8,
+    "inspector": "Joel Mathew",
+    "inspectorEmail": "joel.mathew@trackguard.example",
+    "reportedOn": "2026-11-26T06:00:00.000Z",
+    "speedLimit": 45,
+    "notes": "Shoulder ballast lost after heavy rain.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-26T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.476Z",
+    "updatedAt": "2026-11-27T12:53:20.476Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bbb",
+    "code": "TG-0015",
+    "title": "Missing elastic clips on curve",
+    "category": "Loose Fastening",
+    "severity": "High",
+    "status": "In Progress",
+    "section": "NLK",
+    "line": "Down",
+    "km": 6.2,
+    "inspector": "Ravi Kumar",
+    "inspectorEmail": "ravi.kumar@trackguard.example",
+    "reportedOn": "2026-11-26T06:00:00.000Z",
+    "speedLimit": 60,
+    "notes": "Eleven clips missing on the outer rail. Replacement stock requested.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-26T06:00:00.000Z"
+      },
+      {
+        "status": "In Progress",
+        "at": "2026-11-27T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.478Z",
+    "updatedAt": "2026-11-27T12:53:20.478Z"
+  },
+  {
+    "_id": "6b097d401f32afdc7dbf8bbc",
+    "code": "TG-0016",
+    "title": "Hairline crack on rail head",
+    "category": "Rail Fracture",
+    "severity": "Critical",
+    "status": "Open",
+    "section": "LHV",
+    "line": "Up",
+    "km": 27.4,
+    "inspector": "Asha Menon",
+    "inspectorEmail": "asha.menon@trackguard.example",
+    "reportedOn": "2026-11-27T06:00:00.000Z",
+    "speedLimit": 30,
+    "notes": "Found during the morning foot patrol. Clamped joggled fish plates fitted as a temporary measure.",
+    "history": [
+      {
+        "status": "Open",
+        "at": "2026-11-27T06:00:00.000Z"
+      }
+    ],
+    "createdAt": "2026-11-27T12:53:20.481Z",
+    "updatedAt": "2026-11-27T12:53:20.481Z"
+  }
+]
